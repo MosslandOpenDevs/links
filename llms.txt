@@ -27,7 +27,7 @@ Mossland is infrastructure for the AI civilization. This file lists the verified
 - [Algora](https://algora.moss.land/en): Multi-agent deliberation archive (lifecycle: archive)
 - [BRIDGE](https://bridge.moss.land/): Physical AI governance research (lifecycle: lab)
 - [Governance Monitor](https://monitor.moss.land/): Live dashboard for the AO·Algora·BRIDGE governance stack (lifecycle: lab)
-- [시그나인](https://signine.moss.land/): Free Bitcoin market indicators from the Mossland Research Center (lifecycle: lab)
+- [SIGNINE](https://signine.moss.land/): Free Bitcoin market indicators from the Mossland Research Center (lifecycle: lab)
 
 ## Developers
 - [GitHub](https://github.com/mossland): Official Mossland org on GitHub
