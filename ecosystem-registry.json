@@ -550,7 +550,7 @@
       "sourceOfTruth": null,
       "lastDataAt": null,
       "owner": "mossland",
-      "note": "Serving live data: /api/status returns operational with api, database and llm_router healthy, and the sampled data endpoints return HTTP 200 (verified 2026-08-23). Supersedes the 2026-07-06 observation of HTTP 500 across the data endpoints, which the registry carried until this correction.",
+      "note": "Serving live data: /api/status returns operational with api, database and llm_router healthy, and the sampled data endpoints return HTTP 200 (verified 2026-08-23). Supersedes the 2026-07-06 observation of HTTP 500 across the data endpoints, which the registry carried until this correction. Paid-model generation was stopped on 2026-12-06 (agentic-orchestrator PR #5102): debates continue on a local model only, the second-pass review does not run and no new plans are promoted. The site, the status endpoint and existing records remain available; /api/status still returns operational with llm_router healthy and both paid tiers disabled (as of 2026-12-06).",
       "hidden": false
     },
     {
