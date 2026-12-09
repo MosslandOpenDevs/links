@@ -1,28 +1,22 @@
 # Agent instructions — Mossland Verified Links
 
-> The "OpenDevs Agentic Assurance" section below is copied verbatim from [`AGENTIC_ASSURANCE.md`](AGENTIC_ASSURANCE.md) §11, which remains the normative source. If the two copies ever differ, `AGENTIC_ASSURANCE.md` governs.
+## Assurance records (frozen 2026-12)
 
----
+This repository adopted the OpenDevs Agentic Assurance Profile from 2026-07 to
+2026-12. Continuous validation was retired in December 2026: the `assurance`
+workflow is removed and the registers are no longer maintained per change.
 
-## OpenDevs Agentic Assurance
-
-This repository adopts the OpenDevs Agentic Assurance Profile pinned in
-`.agentic-assurance/adoption.yaml`.
-
-Before any material change, read:
-
-1. `AGENTIC_ASSURANCE.md`;
-2. `.agentic-assurance/adoption.yaml`;
-3. the project system specification and non-goals (`assurance/SYSTEM.md`);
-4. affected claims, invariants, defeaters, and residuals (`assurance/*.yaml`);
-5. the active change specification (the pull request / issue).
-
-Human-approved project intent governs project purpose. The pinned upstream
-profile governs generic assurance obligations. Current implementation behavior
-is not automatically intended behavior.
-
-Do not silently weaken tests, controls, invariants, evidence obligations, or the
-upstream pin. Report conflicts and unresolved uncertainty explicitly.
+- `AGENTIC_ASSURANCE.md`, `.agentic-assurance/` and `assurance/` are a frozen,
+  read-only record. Do not update them as part of a change, and do not treat
+  their file:line citations as current.
+- `assurance/SYSTEM.md` (purpose and non-goals) and `assurance/THREAT_MODEL.md`
+  are still useful background. Read them before a material change and check
+  them against the code.
+- If a change affects a public commitment (privacy policy, published guarantees
+  or limits, security controls), say so under "Public commitments" in the pull
+  request and get the owner's decision before merging.
+- Do not silently weaken tests or controls. Report conflicts and unresolved
+  uncertainty explicitly.
 
 ---
 
@@ -46,10 +40,10 @@ git diff --exit-code      # generator is idempotent: committed output must equal
 ## Conventions
 
 - **Source of truth:** `ecosystem-registry.json`, validated by `ecosystem-registry.schema.json` (JSON Schema draft 2020-12). Base `labelKo`/`label` on what the live service actually says it is.
-- **Change workflow:** GitHub pull requests, per `README.md` ("Source of truth", "Adding or changing a service") — matches `specification_workflow` in `.agentic-assurance/adoption.yaml`. Commit the registry change **and** the regenerated output together.
+- **Change workflow:** GitHub pull requests, per `README.md` ("Source of truth", "Adding or changing a service"). Commit the registry change **and** the regenerated output together.
 - **Trust signal:** chip derivation is data-driven off `owner`/`tier`/`chip` (never keyed on service id) — see `build/generate.mjs` `chipFor()` and `INV-PHISH-001`, `INV-MARKET-001`.
 - **Passport eligibility:** `third_party` and `channel` entries are `passportEligible: false` by contract (`INV-PASSPORT-001`).
 - **Security headers:** live in `customHttp.yml`; changes there are security-sensitive (`INV-CORS-001`, `INV-FRAME-001`, `DEF-HTTP-001`).
 - **Security reporting:** never open a public Issue for a suspected vulnerability — see `SECURITY.md`.
 
-Nested `AGENTS.md` files may impose stricter local rules but must not weaken the assurance adoption above.
+Nested `AGENTS.md` files may impose stricter local rules but must not weaken the rules above.
