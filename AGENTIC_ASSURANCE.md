@@ -1,5 +1,12 @@
 # OpenDevs Agentic Assurance
 
+> **Frozen record (2026-12).** This repository followed the OpenDevs Agentic
+> Assurance Profile from 2026-07 to 2026-12. Continuous validation was retired in
+> December 2026: the `assurance` workflow is removed, and this file,
+> `.agentic-assurance/` and `assurance/` are kept read-only as a record of that
+> period. The obligations described below are no longer in force, and file:line
+> citations in the registers are not kept current.
+
 > **Upstream:** `MosslandOpenDevs/agentic-assurance-profile`, pinned in [`.agentic-assurance/adoption.yaml`](.agentic-assurance/adoption.yaml).
 >
 > **Purpose:** Connect this repository (`links.moss.land`) to the shared OpenDevs assurance profile without duplicating the upstream standard locally.

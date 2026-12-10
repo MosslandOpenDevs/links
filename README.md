@@ -7,7 +7,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-64748b?style=flat)](https://github.com/MosslandOpenDevs/links/blob/main/LICENSE)
 <!-- opendevs-badges:end -->
 
-[![assurance](https://github.com/MosslandOpenDevs/links/actions/workflows/assurance.yml/badge.svg)](https://github.com/MosslandOpenDevs/links/actions/workflows/assurance.yml)
 
 The official **Verified Links** registry for `https://links.moss.land`.
 
@@ -95,12 +94,12 @@ and the CI check at merge time is what guarantees it matches the registry.
 | `favicon.svg`, `apple-touch-icon.png`, `og.png` | Icons + 1200×630 social card |
 | `amplify.yml` | Amplify build (runs the generator) and artifact list |
 | `customHttp.yml` | Amplify response headers (CSP, HSTS, COOP, CORS for the registry, UTF-8 charset for .txt/.xml, etc.) |
-| `.github/` | CI and templates — `workflows/registry.yml` (schema + projection checks), `workflows/assurance.yml` (assurance validator), `scripts/validate-registry.py`, issue forms and the PR template |
+| `.github/` | CI and templates — `workflows/registry.yml` (schema + projection checks), `scripts/validate-registry.py`, issue forms and the PR template |
 | `HEALTH_CONTRACT.md` | The ecosystem-wide health-endpoint contract (`status` / `service` / `timestamp` at `/api/health`) that every Mossland service answers, and that `statusUrl` in the registry points at |
 | `AGENTS.md` | **Read first.** Agent/contributor instructions, build commands, and conventions |
-| `AGENTIC_ASSURANCE.md` | How this repo adopts the OpenDevs Agentic Assurance Profile; §7 defines the material-change workflow |
-| `.agentic-assurance/adoption.yaml` | The pinned upstream profile, adopted profile set, and the human owner (a named maintainers body) |
-| `assurance/` | As-built system spec, invariants, claims, defeaters, residuals, threat model, and bound evidence |
+| `AGENTIC_ASSURANCE.md` | Frozen record (2026-12) of how this repo followed the OpenDevs Agentic Assurance Profile from 2026-07 to 2026-12 |
+| `.agentic-assurance/adoption.yaml` | Frozen record: the profile pin, profile set, and human owner as of 2026-12 |
+| `assurance/` | As-built system spec, threat model, and the rubric changelog (`RUBRIC.md`); the invariant, claim, defeater and residual registers are a frozen record (2026-12) |
 | `SECURITY.md` | Vulnerability reporting — **never** a public Issue |
 | `LICENSE` | MIT |
 
@@ -229,14 +228,13 @@ on links.moss.land cover the service side.
 
 ## Adding or changing a service
 
-> Contributors and agents: read [`AGENTS.md`](AGENTS.md) first. This repo adopts
-> the OpenDevs Agentic Assurance Profile
-> ([`AGENTIC_ASSURANCE.md`](AGENTIC_ASSURANCE.md)). Adding a service is routine.
+> Contributors and agents: read [`AGENTS.md`](AGENTS.md) first. Adding a service is routine.
 > Changing what the registry **means** — a tier or chip's semantics,
 > `passportEligible`, `stampClass`, a `lifecycle` state, the rubric, or the
 > `customHttp.yml` headers —
-> is a *material change* under §7, which means reading and updating the affected
-> artifacts in [`assurance/`](assurance/) as part of the same change.
+> is a *material change*: say so under "Public commitments" in the pull request and
+> get the owner's decision before merging. (The registers in [`assurance/`](assurance/)
+> are a frozen record and are not updated.)
 
 1. Edit `ecosystem-registry.json` (add/modify a service object). Base the
    `labelKo`/`label` on what the live site actually says it is. Bump `version`
