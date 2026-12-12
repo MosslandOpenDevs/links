@@ -28,6 +28,7 @@ Mossland is infrastructure for the AI civilization. This file lists the verified
 - [BRIDGE](https://bridge.moss.land/): Physical AI governance research (lifecycle: lab)
 - [Governance Monitor](https://monitor.moss.land/): Live dashboard for the AO·Algora·BRIDGE governance stack (lifecycle: lab)
 - [SIGNINE](https://signine.moss.land/): Free Bitcoin market indicators from the Mossland Research Center (lifecycle: lab)
+- [Physical Simulation Lab](https://mosslandopendevs.github.io/physical-sim-lab/): Early research preview: reproducible physics simulation experiments (lifecycle: lab)
 
 ## Developers
 - [GitHub](https://github.com/mossland): Official Mossland org on GitHub
