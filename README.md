@@ -273,3 +273,7 @@ contains.
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (the December 2026 update on the assurance records) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
