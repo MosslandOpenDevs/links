@@ -31,7 +31,7 @@ Mossland is infrastructure for the AI civilization. This file lists the verified
 - [Physical Simulation Lab](https://mosslandopendevs.github.io/physical-sim-lab/): Early research preview: reproducible physics simulation experiments (lifecycle: lab)
 
 ## Developers
-- [GitHub](https://github.com/mossland): Official Mossland org on GitHub
+- [GitHub](https://github.com/mossland): Official Mossland GitHub portal
 - [MosslandOpenDevs](https://github.com/MosslandOpenDevs): Open-source dev org on GitHub
 - [Ecosystem Registry](https://links.moss.land/ecosystem-registry.json): Ecosystem registry data (JSON)
 - [llms.txt](https://links.moss.land/llms.txt): AI-readable link list
