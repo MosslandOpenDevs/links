@@ -211,12 +211,13 @@ on links.moss.land cover the service side.
   contract. Both are pinned by the schema's `allOf`, and CI rejects a violation
   (`INV-PASSPORT-001`): exchange and price links *and* off-domain channels
   (Medium, X) never back a Passport stamp.
-- **Empty-but-live services** (currently `signal`: live, but the home view still
-  renders `00` counters) get an explicit `chip: "실험"` while empty; drop the chip
-  once real data appears and it falls through to its **tier** chip — for `signal`
-  (`tier: intelligence`) that is `인텔리전스`, not `베타`, because `인텔리전스`
-  outranks `베타` in the precedence order (see
-  [`assurance/RUBRIC.md`](assurance/RUBRIC.md) §4.1).
+- **Empty-but-live services** get an explicit `chip: "실험"` while empty; drop the
+  chip once real data appears and it falls through to its **tier** chip. `signal`
+  is a current exception: the `00` counters in its initial HTML are loading
+  placeholders, not missing data; it still carries `chip: "실험"` alongside its
+  MIP-1 `lifecycle: "lab"`. Without that override, `signal` (`tier: intelligence`)
+  would show `인텔리전스`, not `베타`, because `인텔리전스` outranks `베타` in the
+  precedence order (see [`assurance/RUBRIC.md`](assurance/RUBRIC.md) §4.1).
 - **`lifecycle` is a governance decision, not curation.** `tier`, `chip` and
   `status` are Mossland's own editorial judgements; `lifecycle` is a Mossland DAO
   decision recorded here because MIP-1 makes this registry its source of truth.
